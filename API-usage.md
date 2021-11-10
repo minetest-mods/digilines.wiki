@@ -24,15 +24,15 @@ minetest.register_node("node:name", {
 	...,
 	digilines = {
 		receptor = {
-			-- expected to be ruleset, indicates locations where this node can transmit messages to
+			-- expected to be ruleset, indicates locations where this node can transmit messages to. Omit to use default rules.
 			rules = {},
 		},
 		wire = {
-			-- expected to be ruleset, indicates locations where this node can relay messages from and to
+			-- expected to be ruleset, indicates locations where this node can relay messages from and to. Omit to use default rules.
 			rules = {},
 		}
 		effector = {
-			-- expected to be ruleset, indicates locations where this node can receive messages from
+			-- expected to be ruleset, indicates locations where this node can receive messages from. Omit to use default rules.
 			rules = {},
 			-- invoked when this node receives a message from digiline
 			action = function(position_of_message, nodedef, channel, message) end
